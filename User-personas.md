@@ -2,16 +2,14 @@
 	
 **Catherine**, a professor of _literature_, studies the _journal as a literary genre_  
 
-	
 **Philippa**, a graduate student in _economic history_, working on industrial action in the _mining industry_
 	
 **Robert**, lecturer in _ecclesiastical history_, studies _bishops and their clergy_ in the 20th c.
 	
-Ruth	Historian of theology	The circulation of ideas about the Reformation
-Ruth		
-Sophie	Graduate student in political science	The House of Lords in the 1920s
-Sophie		
-Sophie		
+**Ruth**, a historian of _theology_, writing on ideas about the _Reformation_
+	
+**Sophie**, graduate student in _political science_, working on the _House of Lords_ in the 1920s
+		
 Angela	Lecturer in gender history	Women and the church in the twentieth century
 Angela		
 Sarah	Biographer	Henson’s career as a whole

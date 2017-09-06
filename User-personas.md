@@ -24,7 +24,7 @@
 	
 **Chris**, a _local historian_ in his spare time, writing a book on the _history of Darlington_
 	
-**Mark**, a professional _family history researcher_ working on COunty Durham on behalf of clients
+**Mark**, a professional _family history researcher_ working on County Durham on behalf of clients
 	
 **Michael**, _retired_, writing the _life of his grandfather_, a parish priest in Durham
 	

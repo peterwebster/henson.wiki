@@ -2,7 +2,7 @@ This page details the stages through which each volume will go, with standardise
 
 |  BeginsWith | Responsibility|Processing   |InProgress   | FinalFile   |
 |---|---|---|---|---|
-|| JS/PW/KPH/HI| Checking Word transcription for accuracy |||
-| Vol00.docx  | PW  | Conversion from Word to Word-like XML   |   | Vol00_v1.xml   |
-|   |   |   |   |   |
-|   |   |   |   |   |
+|| JS/PWi/KPH/HI| [optional] Checking Word transcription for accuracy || Vol00.docx|
+| Vol00.docx  | PWe  | Conversion from Word to Word-like XML   |   | Vol00_v1.xml   |
+| Vol00_v1.xml  | PWe   | Coversion from Word-like XML to editable XML   |   | Vol00_v2.xml   |
+|  Vol00_v2.xml | KPH/HI   | Edit and markup  | Vol00_v2_working.xml   | Vol00_v3.xml   |

@@ -14,4 +14,4 @@ This may seem rather involved, but it will help the management of data a great d
 |6| V00v4.xml|KPH/HI/PW|Resolve queries||V00v5.xml|
 |7|V00v5.xml|JS/PWi|Review and approve||V00_FINAL.xml|
 
-PWe then splits the files into daily components, and converts to TEI-compliant XML ready for ingest to the repository.
+PWe then converts to TEI-compliant XML ready for ingest to the repository (stage 8).

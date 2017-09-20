@@ -16,6 +16,6 @@ This may seem rather involved, but it will help the management of data a great d
 
 PWe then converts to TEI-compliant XML ready for ingest to the repository (stage 7).
 
-On a shared Durham drive, we need therefore the following folders: Transcriptions; Stage1_Word; Stage3_to_markup ; Stage4_final ; Stage5; Stage 6; Stage7_to_ingest.  (In each case, the end product of each stage is stored in the correspondingly numbered folder.)
+On a shared Durham drive, we need therefore the following folders: Transcriptions; Stage1_Word; Stage2_to_markup; Stage3; Stage4 ; Stage5; Stage6; Stage7_to_ingest.  (In each case, the end product of each stage is stored in the correspondingly numbered folder.)  We also need one for our persons/organisations information, called Annotations.
 
 As well as for research-related documents, the Dropbox folder will be the principal way of transferring files between Peter W and Durham, a whole volume at a time.

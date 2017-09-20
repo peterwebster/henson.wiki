@@ -14,4 +14,8 @@ This may seem rather involved, but it will help the management of data a great d
 |5| dd-mm-yy_v4.xml|KPH/HI/PW|Resolve queries||dd-mm-yy_v5.xml|
 |6| dd-mm-yy_v5.xml|JS/PWi|Review and approve||dd-mm-yy_FINAL.xml|
 
-PWe then converts to TEI-compliant XML ready for ingest to the repository (stage 8).
+PWe then converts to TEI-compliant XML ready for ingest to the repository (stage 7).
+
+On a shared Durham drive, we need therefore the following folders: Transcriptions; Stage1_Word; Stage3_to_markup ; Stage4_final ; Stage5; Stage 6; Stage7_to_ingest.  (In each case, the end product of each stage is stored in the correspondingly numbered folder.)
+
+As well as for research-related documents, the Dropbox folder will be the principal way of transferring files between Peter W and Durham, a whole volume at a time.

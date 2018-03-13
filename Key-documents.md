@@ -1,1 +1,0 @@
-Sample journal entry XML, containing every possible kind of markup (v1.0)

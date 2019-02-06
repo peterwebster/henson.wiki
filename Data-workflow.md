@@ -5,7 +5,7 @@ Each numbered stage begins with a file at a certain stage of processing; some (w
 This may seem rather involved, but it will help the management of data a great deal.
 
 | Stage|  BeginsWith | Responsibility|Processing   |
-|---|---|---|
+|---|---|---|---|
 | 1| JS/PWi/KPH/HI| [optional] Checking Word transcription for accuracy (of text) |
 |2a| PWe  | Convert Word to Word-like XML   |
 |2b|  PWe   | Convert to editable XML (split files)   |
